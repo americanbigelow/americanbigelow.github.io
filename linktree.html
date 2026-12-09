@@ -38,29 +38,38 @@
         }
 
         /* Link column */
-        .links {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 20px;
-        }
+.links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    justify-items: center;
+    gap: 25px 20px;
+}
 
-        .links a {
-            display: block;
-            width: 100%;
-            max-width: 300px;
-            text-decoration: none;
-        }
+.links a {
+    display: flex;
+    width: 100%;
+    max-width: 220px;
+    min-height: 65px;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
 
-        /* Link icons */
-        .links img {
-            display: block;
-            width: 100%;
-            max-width: 250px;
-            height: 55px;
-            object-fit: contain;
-            margin: 0 auto;
-        }
+.links img {
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    height: 55px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+/* QR code */
+.links img.qr-code {
+    width: 100px;
+    height: 100px;
+}
 
     </style>
 </head>
